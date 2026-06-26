@@ -1,0 +1,44 @@
+{
+  "model": "GradientBoostingClassifier",
+  "feature_pipeline": "TF-IDF (bigrams, 3000 features) + 15 handcrafted features",
+  "accuracy": 100.0,
+  "roc_auc": 1.0,
+  "confusion_matrix": {
+    "true_negatives": 7,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "true_positives": 6
+  },
+  "demo_classifications": [
+    {
+      "email": "URGENT: Your PayPal account has been limited! Verify at http://paypal-confirm.sc",
+      "prediction": "Phishing",
+      "confidence": 100.0,
+      "correct": true
+    },
+    {
+      "email": "Hi team, the all-hands meeting is tomorrow at 3 PM in Room A. Please review the ",
+      "prediction": "Safe",
+      "confidence": 100.0,
+      "correct": true
+    },
+    {
+      "email": "You've been selected for a FREE iPhone! Claim at http://free-iphone-winner.phish",
+      "prediction": "Phishing",
+      "confidence": 100.0,
+      "correct": true
+    },
+    {
+      "email": "Your monthly invoice for June is attached. Payment is due by the 30th. Thank you",
+      "prediction": "Safe",
+      "confidence": 100.0,
+      "correct": true
+    },
+    {
+      "email": "ALERT: Unusual login detected on your bank account! Confirm identity http://bank",
+      "prediction": "Phishing",
+      "confidence": 100.0,
+      "correct": true
+    }
+  ]
+}
